@@ -1,0 +1,6 @@
+bin/lumina-config
+bin/lumina-search
+bin/lumina-xconfig
+share/applications/lumina-config.desktop
+share/applications/lumina-search.desktop
+share/applications/lumina-xconfig.desktop
