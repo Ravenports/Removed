@@ -236,7 +236,8 @@ def write_out_index(deleted_ports):
         fout.write("```\n\n---\n\n```\n")
         #          "bucket_00  0123456789  2017-04-22T11:42:17-05:00  ravensys-uname
         for name, data in sorted(deleted_ports.items()):
-            fout.write(f"{data[0]}  {data[1]}  {data[2]}  {name}\n")
+            timestamp = data[2].replace("Z", "+00:00")
+            fout.write(f"{data[0]}  {data[1]}  {timestamp}  {name}\n")
         fout.write("```\n")
 
 
