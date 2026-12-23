@@ -31,9 +31,13 @@ bucket_81  6032dd43c3  2026-10-31T22:47:30+00:00  afdko
 bucket_D3  665ca0b6fd  2026-02-22T19:38:14+00:00  agrep
 bucket_BE  620372bb6d  2024-04-25T15:12:09+00:00  ansible
 bucket_0C  09ddfa97e2  2021-06-20T06:22:15+00:00  ansible-base
+bucket_F2  7cf9489a9c  2026-12-17T16:06:07+00:00  apq-base
 bucket_8D  26be62675c  2021-09-04T21:05:17+00:00  apq-mysql
+bucket_C0  7cf9489a9c  2026-12-17T16:06:07+00:00  apq-odbc
+bucket_BB  7cf9489a9c  2026-12-17T16:06:07+00:00  apq-pgsql
 bucket_02  d4b15586b3  2023-08-08T17:25:59-05:00  asis
 bucket_DF  94f28d79e9  2021-04-07T18:32:07+00:00  aspell-he
+bucket_EB  8a05b7036e  2026-12-11T13:54:33+00:00  aspell-lv
 bucket_49  baddaa3d61  2023-03-11T18:42:10+00:00  at-spi2-atk
 bucket_51  7fc91a0504  2023-03-11T18:42:55+00:00  atk
 bucket_53  4ddf0d929c  2023-09-11T23:57:43+00:00  autotools-wrappers
@@ -51,6 +55,7 @@ bucket_15  93c791c4c2  2024-10-17T15:18:43+00:00  clang17
 bucket_32  0c547af541  2025-04-27T16:53:09+00:00  clang18
 bucket_A1  02ee7129e9  2026-04-01T11:43:48+00:00  clang19
 bucket_CF  04107379b4  2026-05-17T21:54:00+00:00  clang20
+bucket_B1  d930bb075f  2026-12-21T05:18:59+00:00  clang21
 bucket_26  4e9ec98a95  2023-04-22T13:53:32+00:00  cmake-trinity
 bucket_7B  b5f5599847  2026-11-30T06:20:11-06:00  coinmp
 bucket_80  6ab1ad7a72  2026-08-04T20:29:44+02:00  comtrya
@@ -105,6 +110,7 @@ bucket_AF  65ce19b2e5  2024-05-04T00:17:34+00:00  go14
 bucket_00  d1580cbf1a  2023-09-09T15:32:31+02:00  gpr
 bucket_4F  9708a056ab  2024-11-19T19:24:03+00:00  gpr-unit-provider
 bucket_34  6a71da7c6f  2020-08-09T15:02:26+00:00  gps
+bucket_83  4f43556624  2026-12-12T06:42:38+00:00  gray-harness
 bucket_64  234f817898  2017-03-31T15:11:06-05:00  gsed
 bucket_AB  ebf88e665a  2020-12-14T15:49:46+00:00  gstreamer
 bucket_2D  b7ab221233  2024-12-22T16:29:12+01:00  gstreamer1-plugins-core
@@ -176,6 +182,7 @@ bucket_8E  93c791c4c2  2024-10-17T15:18:43+00:00  lld17
 bucket_13  0c547af541  2025-04-27T16:53:09+00:00  lld18
 bucket_F5  02ee7129e9  2026-04-01T11:43:48+00:00  lld19
 bucket_C2  04107379b4  2026-05-17T21:54:00+00:00  lld20
+bucket_E0  bfd4a78cd8  2026-12-21T05:20:49+00:00  lld21
 bucket_1F  4fe5e064b9  2025-12-05T04:17:34+00:00  llvm-libunwind
 bucket_61  c57b70f321  2023-01-22T02:34:43+00:00  llvm13
 bucket_A8  befd8453e4  2023-10-26T00:07:49+00:00  llvm15
@@ -184,6 +191,7 @@ bucket_C4  93c791c4c2  2024-10-17T15:18:43+00:00  llvm17
 bucket_61  0c547af541  2025-04-27T16:53:09+00:00  llvm18
 bucket_6D  02ee7129e9  2026-04-01T11:43:48+00:00  llvm19
 bucket_5A  04107379b4  2026-05-17T21:54:00+00:00  llvm20
+bucket_B0  14561ead90  2026-12-21T05:21:15+00:00  llvm21
 bucket_B9  b46bfd7f49  2020-05-29T13:03:57-05:00  llvm40
 bucket_4A  378487cb93  2018-07-23T14:02:13-05:00  llvm50
 bucket_73  28641cd396  2018-09-21T12:23:24-05:00  llvm60
@@ -259,9 +267,12 @@ bucket_B0  30ce65134a  2017-07-10T20:37:32-05:00  perl-Acme-OCEORA-Utils
 bucket_2B  c710866d81  2017-06-13T15:26:50-05:00  perl-Algorithm-AdaGrad
 bucket_2E  ba4ff110ed  2017-06-13T01:14:48-05:00  perl-Algorithm-AhoCorasick-XS
 bucket_65  fd8a4ecf02  2017-06-14T23:21:42-05:00  perl-Algorithm-CP-IZ
+bucket_76  f3af4e9d83  2026-12-10T01:33:48+00:00  perl-Algorithm-ExpectationMaximization
 bucket_6E  69517a4497  2025-06-13T16:58:28+00:00  perl-Algorithm-HITS
 bucket_4E  69517a4497  2025-06-13T16:58:28+00:00  perl-Algorithm-HITS-Lite
+bucket_5A  f3af4e9d83  2026-12-10T01:33:48+00:00  perl-Algorithm-KMeans
 bucket_7B  c710866d81  2017-06-13T15:26:50-05:00  perl-Algorithm-KNN-XS
+bucket_0E  f3af4e9d83  2026-12-10T01:33:48+00:00  perl-Algorithm-LinearManifoldDataClusterer
 bucket_33  c710866d81  2017-06-13T15:26:50-05:00  perl-Algorithm-MedianSelect-XS
 bucket_E1  69517a4497  2025-06-13T16:58:28+00:00  perl-Algorithm-PageRank
 bucket_48  69517a4497  2025-06-13T16:58:28+00:00  perl-Algorithm-PageRank-XS
@@ -297,6 +308,7 @@ bucket_4C  ae83e8600e  2020-04-26T14:23:16+00:00  perl-IO-CaptureOutput
 bucket_46  ebc56f1ee2  2019-12-13T18:25:03-06:00  perl-IO-stringy
 bucket_26  89b643cd8d  2026-01-29T19:10:09+00:00  perl-Locale-Msgfmt
 bucket_5E  d4ea1f2ad7  2017-06-14T11:47:50-05:00  perl-Mac-SystemDirectory
+bucket_43  f3af4e9d83  2026-12-10T01:33:48+00:00  perl-Math-GSL
 bucket_47  30ce65134a  2017-07-10T20:37:32-05:00  perl-Math-Random-ISAAC
 bucket_F3  6c1c952b17  2017-06-15T00:28:35-05:00  perl-Meta-Builder
 bucket_C6  413e8f6a64  2017-06-14T10:36:51-05:00  perl-Mock-Quick
@@ -904,6 +916,7 @@ bucket_BD  1c171ee9d2  2019-01-09T21:55:26-06:00  python-django-mathfilters
 bucket_03  1c171ee9d2  2019-01-09T21:55:26-06:00  python-django-pure-pagination
 bucket_9B  1c171ee9d2  2019-01-09T21:55:26-06:00  python-django-qsstats-magic
 bucket_72  02834c89dd  2018-05-20T17:30:05-05:00  python-django-rest-swagger
+bucket_0A  51b1567a23  2026-12-11T14:04:19+00:00  python-django-suit
 bucket_CE  901b394f8f  2026-02-04T20:24:52+00:00  python-django-tagging
 bucket_C6  14e8af25d5  2020-04-20T06:21:50+00:00  python-django_compressor
 bucket_39  1c171ee9d2  2019-01-09T21:55:26-06:00  python-djangorestframework-recursive
@@ -1023,6 +1036,7 @@ bucket_37  e8f63d61f4  2023-02-17T06:45:08+00:00  sdl_sound
 bucket_B3  ca1d3d8957  2020-04-28T23:11:36+00:00  sha256
 bucket_23  2344739cd5  2026-11-24T00:03:48+00:00  shadowsocks-libev
 bucket_AD  d956c5b780  2026-03-28T00:01:33+00:00  shiboken6
+bucket_70  c96b8fd07e  2026-12-17T16:53:55+00:00  slider
 bucket_8B  7c7410b570  2024-11-22T14:10:12+00:00  spidermonkey
 bucket_FF  ec8ee4e244  2018-08-04T18:39:03+02:00  spidermonkey-ff17
 bucket_AF  12c0d9830b  2018-08-06T10:16:02+02:00  spidermonkey-ff52
@@ -1046,6 +1060,7 @@ bucket_A9  ec0fb2132a  2026-02-12T13:21:21+00:00  wxWidgets30
 bucket_29  5df70fadd7  2018-05-13T18:09:56-05:00  xorg-bigreqsproto
 bucket_A8  5df70fadd7  2018-05-13T18:09:56-05:00  xorg-compositeproto
 bucket_D3  5df70fadd7  2018-05-13T18:09:56-05:00  xorg-damageproto
+bucket_F2  61101fb34d  2026-12-10T05:47:41+00:00  xorg-dmx
 bucket_88  5df70fadd7  2018-05-13T18:09:56-05:00  xorg-dmxproto
 bucket_71  5df70fadd7  2018-05-13T18:09:56-05:00  xorg-dri2proto
 bucket_5C  5df70fadd7  2018-05-13T18:09:56-05:00  xorg-dri3proto

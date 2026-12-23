@@ -1,0 +1,37 @@
+DEF[PORTVERSION]=	1.1.5
+DEF[XNAME]=		dmx
+DEF[ALTNAME]=		libdmx
+# ----------------------------------------------------------------------------
+
+NAMEBASE=		xorg-${XNAME}
+VERSION=		${PORTVERSION}
+KEYWORDS=		x11
+VARIANTS=		std
+SDESC[std]=		DMX extension library
+HOMEPAGE=		https://www.x.org/
+CONTACT=		nobody
+
+DOWNLOAD_GROUPS=	main
+SITES[main]=		XORG/individual/lib
+DISTFILE[1]=		${ALTNAME}-${PORTVERSION}.tar.xz:main
+DIST_SUBDIR=		xorg
+
+SPKGS[std]=		set primary dev man
+
+OPTIONS_AVAILABLE=	none
+OPTIONS_STANDARD=	none
+
+LICENSE=		MIT:primary
+LICENSE_FILE=		MIT:{{WRKSRC}}/COPYING
+LICENSE_SCHEME=		solo
+
+USES=			cpe libtool
+XORG_COMPONENTS=	x11 xext
+CPE_VENDOR=		x
+CPE_PRODUCT=		${ALTNAME}
+DISTNAME=		${ALTNAME}-${PORTVERSION}
+MUST_CONFIGURE=		gnu
+INSTALL_TARGET=		install-strip
+
+# FPC dropped this
+# FPC_EQUIVALENT=		x11/${ALTNAME}

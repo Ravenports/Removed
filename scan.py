@@ -114,13 +114,11 @@ def get_unix_epoch(commit_time):
 
 def return_to_head(repo_path):
     """
-    Moves the repository from an arbitrary commit back to the
-    remote's default branch head (main/master).
+    Switches the repository back to the local master branch.
     """
     try:
-        # 'origin/HEAD' is a symbolic ref that points to the default branch
         subprocess.run(
-            ["git", "-C", repo_path, "checkout", "origin/HEAD"],
+            ["git", "-C", repo_path, "switch", "master"],
             check=True,
             capture_output=True,
             text=True
@@ -362,8 +360,10 @@ def main():
         devnull = os.open(os.devnull, os.O_WRONLY)
         os.dup2(devnull, sys.stdout.fileno())
     finally:
-        write_out_index(deleted_ports)
-        return_to_head(rsource)
+        try:
+            write_out_index(deleted_ports)
+        finally:
+            return_to_head(rsource)
 
 
 if __name__ == "__main__":
